@@ -6,6 +6,10 @@
 <title>ПЗУ Меридијан Медикал – Физикална медицина и рехабилитација Скопје</title>
 <meta name="description" content="Специјалистичка ординација за физикална медицина и рехабилитација во Скопје. Електротерапија, ласер, кинезитерапија и напредни третмани со д-р Саво Трајановиќ.">
 <link rel="canonical" href="https://meridianmedikal.mk/">
+<link rel="alternate" hreflang="mk" href="https://meridianmedikal.mk/">
+<link rel="alternate" hreflang="en" href="https://meridianmedikal.mk/en/">
+<link rel="alternate" hreflang="sq" href="https://meridianmedikal.mk/sq/">
+<link rel="alternate" hreflang="x-default" href="https://meridianmedikal.mk/">
 <meta name="robots" content="index, follow">
 <link rel="icon" href="assets/logo.png" type="image/png">
 <meta property="og:title" content="ПЗУ Меридијан Медикал – Физикална медицина и рехабилитација Скопје">
@@ -116,6 +120,11 @@ a:focus-visible,button:focus-visible{outline:2px solid #60A5FA;outline-offset:3p
 .mm-burger{display:none}
 .mm-nav-close{display:none}
 .mm-cta-mobile{display:none}
+.mm-lang{flex:none;display:flex;align-items:center;margin-left:clamp(8px,1vw,16px)}
+.mm-lang a{display:inline-flex;align-items:center;min-height:44px;padding:0 clamp(6px,0.6vw,10px);font-family:'Oswald',sans-serif;font-size:clamp(13px,1vw,15px);font-weight:500;letter-spacing:0.08em;color:#CBD5E1;border-bottom:2px solid transparent}
+.mm-lang a:hover{color:#FFFFFF}
+.mm-lang a[aria-current="true"]{color:#FFFFFF;border-bottom-color:#60A5FA}
+@media (max-width:768px){.mm-lang{order:2;margin-left:auto;margin-right:8px}.mm-burger{order:3}}
 
 .pt-wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,4vw,64px);align-items:start}
 .pt-col{display:flex;flex-direction:column;gap:20px;min-width:0;position:relative}
@@ -241,6 +250,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #60A5FA;outline-offset:3p
       <a href="#kontakt" class="mm-cta-mobile" style="display:none;align-items:center;justify-content:center;min-height:52px;padding:0 24px;background:#FFFFFF;border:1px solid #334155;border-radius:4px;color:#0F172A;font-family:'Oswald',sans-serif;font-size:16px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase">Закажете преглед</a>
       </nav>
       <a href="#kontakt" class="mm-cta" style="flex:none;display:inline-flex;align-items:center;justify-content:center;padding:clamp(9px,0.7vw,13px) clamp(14px,1.3vw,24px);background:#FFFFFF;border:1px solid #334155;border-radius:4px;color:#0F172A;font-family:'Oswald',sans-serif;font-size:clamp(13px,1vw,16px);font-weight:700;letter-spacing:0.06em;text-transform:uppercase;white-space:nowrap;transition:all 0.25s ease" style-hover="background:#334155;border-color:#475569;color:#FFFFFF;box-shadow:0 8px 22px rgba(2,6,23,0.4)">Закажете преглед</a>
+      <nav class="mm-lang" aria-label="Јазик"><a href="./" data-lang="mk" hreflang="mk" lang="mk" aria-current="true">MK</a><a href="en/" data-lang="en" hreflang="en" lang="en">EN</a><a href="sq/" data-lang="sq" hreflang="sq" lang="sq">SQ</a></nav>
     </div>
   </header>
 
@@ -609,7 +619,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #60A5FA;outline-offset:3p
     <div style="background:#0F172A;padding:clamp(48px,6vw,72px) 8% 28px">
       <div style="display:flex;flex-wrap:wrap;gap:40px clamp(32px,5vw,72px);padding-bottom:clamp(28px,3.5vw,44px);border-bottom:1px solid rgba(148,163,184,0.14)">
         <div style="flex:1.4 1 260px;min-width:240px;display:flex;flex-direction:column;gap:14px">
-          <span style="font-family:'Oswald',sans-serif;font-size:20px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#FFFFFF">ПЗУ Меридијан Медикал</span>
+          <div style="background:#FFFFFF;padding:10px 14px 8px;width:min(250px,100%)"><img src="assets/logo-mk.png" alt="ПЗУ Меридијан Медикал" loading="lazy" style="display:block;width:100%;height:auto"></div>
           <p style="margin:0;max-width:320px;font-size:15px;line-height:1.65;color:#94A3B8;text-wrap:pretty">Специјалистичка ординација за физикална терапија и рехабилитација</p>
           <div style="display:flex;align-items:center;gap:12px;margin-top:6px">
             <span style="font-family:'Oswald',sans-serif;font-size:38px;line-height:1;font-weight:700;color:#FFFFFF">20+</span>
