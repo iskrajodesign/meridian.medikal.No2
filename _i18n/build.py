@@ -87,7 +87,7 @@ def build(page, lang):
     s = switcher(s, page, lang)
     s = s.replace('<html lang="mk">', '<html lang="%s">' % lang)
     s = s.replace('content="mk_MK"', 'content="%s"' % LOCALE[lang])
-    s = s.replace('assets/logo-mk.png', 'assets/logo-%s.png' % lang).replace('assets/og-mk.png', 'assets/og-%s.png' % lang)
+    s = s.replace('assets/logo-mk-w.png', 'assets/logo-%s-w.png' % lang).replace('assets/logo-mk.png', 'assets/logo-%s.png' % lang).replace('assets/og-mk.png', 'assets/og-%s.png' % lang)
     # canonical, og:url and schema urls point at the language version
     s = re.sub(r'(<link rel="canonical" href=")[^"]*"', lambda m: m.group(1) + url(lang, page) + '"', s)
     s = re.sub(r'(<meta property="og:url" content=")[^"]*"', lambda m: m.group(1) + url(lang, page) + '"', s)
