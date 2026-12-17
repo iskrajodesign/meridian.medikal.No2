@@ -108,7 +108,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #60A5FA;outline-offset:3p
   </section>
 
   <section data-screen-label="Treatments" style="background:#0F172A;padding:clamp(8px,1.5vw,24px) 8% clamp(64px,8vw,112px)">
-    <div class="mm-tretmani-grid" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;max-width:1240px;margin:0 auto">
+    <div class="mm-tretmani-grid" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;max-width:1240px;margin:0 auto">
 
       <a href="#shockwave" data-id="shockwave" onClick="{{ openTreatment }}" onKeyDown="{{ keyOpenTreatment }}" style="text-decoration:none;cursor:pointer;min-width:0;display:flex;flex-direction:column;background:#1A2332;border:1px solid #1E3A5F;border-radius:8px;overflow:hidden;transition:all 0.3s ease" style-hover="--zoom:1.03;border-color:#38BDF8;transform:translateY(-6px);box-shadow:0 0 0 1px rgba(56,189,248,0.55),0 0 36px rgba(56,189,248,0.28),0 24px 48px rgba(2,6,23,0.55)">
         <div style="position:relative;aspect-ratio:16/10;overflow:hidden;background:#0F172A">
@@ -162,6 +162,32 @@ a:focus-visible,button:focus-visible{outline:2px solid #60A5FA;outline-offset:3p
         </div>
       </a>
 
+      <a href="#orthotrac" data-id="orthotrac" onClick="{{ openTreatment }}" onKeyDown="{{ keyOpenTreatment }}" style="text-decoration:none;cursor:pointer;min-width:0;display:flex;flex-direction:column;background:#1A2332;border:1px solid #1E3A5F;border-radius:8px;overflow:hidden;transition:all 0.3s ease" style-hover="--zoom:1.03;border-color:#38BDF8;transform:translateY(-6px);box-shadow:0 0 0 1px rgba(56,189,248,0.55),0 0 36px rgba(56,189,248,0.28),0 24px 48px rgba(2,6,23,0.55)">
+  <div style="position:relative;aspect-ratio:16/10;overflow:hidden;background:#0F172A">
+    <img src="../assets/orthotrac.jpg" loading="lazy" decoding="async" alt="Patient in the Orthotrac Lasedia chair" style="display:block;width:100%;height:100%;object-fit:cover;object-position:50% 25%;transform:scale(var(--zoom,1));transition:transform 0.6s ease">
+    <div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(to top,rgba(26,35,50,0.95) 0%,rgba(26,35,50,0.55) 38%,rgba(26,35,50,0) 70%)"></div>
+    <span style="position:absolute;left:16px;bottom:16px;padding:6px 14px;background:#1D4ED8;color:#FFFFFF;border-radius:4px;box-shadow:0 4px 14px rgba(0,0,0,0.4);font-family:'Oswald',sans-serif;font-size:13px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase">Neck and back</span>
+  </div>
+  <div style="padding:22px 24px 26px;display:flex;flex-direction:column;gap:6px">
+    <h3 style="margin:0;font-family:'Oswald',sans-serif;font-size:22px;line-height:1.2;font-weight:600;letter-spacing:0.03em;text-transform:uppercase;color:#60A5FA">Orthotrac Lasedia</h3>
+    <p style="margin:0;font-size:15px;line-height:1.5;color:#94A3B8">Gentle traction for the neck and lower back</p>
+          <span style="margin-top:8px;font-family:'Oswald',sans-serif;font-size:13px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#60A5FA;display:inline-flex;align-items:center;gap:6px">Details <span aria-hidden="true">→</span></span>
+  </div>
+</a>
+
+      <a href="#sis" data-id="sis" onClick="{{ openTreatment }}" onKeyDown="{{ keyOpenTreatment }}" style="text-decoration:none;cursor:pointer;min-width:0;display:flex;flex-direction:column;background:#1A2332;border:1px solid #1E3A5F;border-radius:8px;overflow:hidden;transition:all 0.3s ease" style-hover="--zoom:1.03;border-color:#38BDF8;transform:translateY(-6px);box-shadow:0 0 0 1px rgba(56,189,248,0.55),0 0 36px rgba(56,189,248,0.28),0 24px 48px rgba(2,6,23,0.55)">
+  <div style="position:relative;aspect-ratio:16/10;overflow:hidden;background:#0F172A">
+    <img src="../assets/sis.jpg" loading="lazy" decoding="async" alt="SIS magnet treatment on the back" style="display:block;width:100%;height:100%;object-fit:cover;object-position:50% 60%;transform:scale(var(--zoom,1));transition:transform 0.6s ease">
+    <div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(to top,rgba(26,35,50,0.95) 0%,rgba(26,35,50,0.55) 38%,rgba(26,35,50,0) 70%)"></div>
+    <span style="position:absolute;left:16px;bottom:16px;padding:6px 14px;background:#1D4ED8;color:#FFFFFF;border-radius:4px;box-shadow:0 4px 14px rgba(0,0,0,0.4);font-family:'Oswald',sans-serif;font-size:13px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase">Pain and muscles</span>
+  </div>
+  <div style="padding:22px 24px 26px;display:flex;flex-direction:column;gap:6px">
+    <h3 style="margin:0;font-family:'Oswald',sans-serif;font-size:22px;line-height:1.2;font-weight:600;letter-spacing:0.03em;text-transform:uppercase;color:#60A5FA">SIS therapy</h3>
+    <p style="margin:0;font-size:15px;line-height:1.5;color:#94A3B8">Magnetic field for pain relief and faster healing</p>
+          <span style="margin-top:8px;font-family:'Oswald',sans-serif;font-size:13px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#60A5FA;display:inline-flex;align-items:center;gap:6px">Details <span aria-hidden="true">→</span></span>
+  </div>
+</a>
+
     </div>
   </section>
 
@@ -174,8 +200,14 @@ a:focus-visible,button:focus-visible{outline:2px solid #60A5FA;outline-offset:3p
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg>
           </button>
         </div>
-        <div style="overflow:auto;display:flex;justify-content:center;background:#FFFFFF">
-          <img src="{{ modalImg }}" alt="{{ modalAlt }}" style="display:block;max-width:100%;width:auto;height:auto">
+        <div style="overflow:auto;display:flex;flex-direction:column;align-items:center;background:#FFFFFF">
+          <sc-if value="{{ modalNoText }}" hint-placeholder-val="{{ true }}">
+            <img src="{{ modalImg }}" alt="{{ modalAlt }}" style="display:block;max-width:100%;width:auto;height:auto">
+          </sc-if>
+          <sc-if value="{{ modalHasText }}" hint-placeholder-val="{{ false }}">
+            <img src="{{ modalImg }}" alt="{{ modalAlt }}" style="display:block;width:100%;height:min(44vh,420px);object-fit:cover;object-position:50% 30%">
+            <p style="margin:0;padding:clamp(20px,3vw,32px);font-size:clamp(16px,1.4vw,19px);line-height:1.7;color:#0F172A;text-wrap:pretty">{{ modalText }}</p>
+          </sc-if>
         </div>
       </div>
     </div>
@@ -221,6 +253,8 @@ const TREATMENTS = {
   shockwave: { title: "Shockwave therapy (extracorporeal shock wave therapy)", img: "../assets/shockwave-detail.png", alt: "Detailed description of Shockwave therapy" },
   kaudalen: { title: "Caudal block", img: "../assets/kaudalen-detail.jpg", alt: "Detailed description of the Caudal block" },
   prp: { title: "PRP treatment", img: "../assets/prp-detail.png", alt: "Detailed description of PRP treatment" },
+  orthotrac: { title: "Orthotrac Lasedia", img: "../assets/orthotrac.jpg", alt: "Patient in the Orthotrac Lasedia chair", text: "ORTHOTRAC LASEDIA is a modern Japanese device for gentle traction of the neck and lower back. It reduces pressure on the spine and relieves muscle stiffness and pain. It is designed as a comfortable heated chair that lowers itself, so the treatment is completely safe, pleasant and adapted to each patient." },
+  sis: { title: "SIS therapy with a super inductive magnet", img: "../assets/sis.jpg", alt: "SIS magnet treatment on the back", text: "The Super Inductive System (SIS) is a non-invasive medical technology in physical therapy that uses a high-intensity electromagnetic field to relieve pain, stimulate the muscles and speed up the healing of tissues and bones." },
   genikularen: { title: "Genicular block in the knee under ultrasound", img: "../assets/genikularen-detail.png", alt: "Detailed description of the Genicular block" },
 };
 class Component extends DCLogic {
@@ -246,6 +280,9 @@ class Component extends DCLogic {
       modalImg: t ? t.img : "../assets/shockwave.png",
       modalTitle: t ? t.title : "",
       modalAlt: t ? t.alt : "",
+      modalText: t && t.text ? t.text : "",
+      modalHasText: !!(t && t.text),
+      modalNoText: !(t && t.text),
       openTreatment: this.openTreatment,
       keyOpenTreatment: this.keyOpenTreatment,
       stopClick: this.stopClick,
