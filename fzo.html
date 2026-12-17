@@ -45,6 +45,9 @@ a:focus-visible,button:focus-visible{outline:2px solid #60A5FA;outline-offset:3p
 .mm-lang a{display:inline-flex;align-items:center;min-height:44px;padding:0 clamp(6px,0.6vw,10px);font-family:'Oswald',sans-serif;font-size:clamp(13px,1vw,15px);font-weight:500;letter-spacing:0.08em;color:#E2E8F0;border-bottom:2px solid transparent}
 .mm-lang a:hover{color:#93C5FD}
 .mm-lang a[aria-current="true"]{color:#FFFFFF;border-bottom-color:#60A5FA}
+@media (min-width:769px){.mm-nav{flex-wrap:nowrap !important;min-width:0 !important}.mm-nav a{white-space:nowrap}}
+@media (min-width:769px) and (max-width:1500px){.mm-nav a{padding:8px 7px !important;font-size:13px !important;letter-spacing:0.05em !important}.mm-lang{margin-left:4px}}
+@media (min-width:769px) and (max-width:1120px){.mm-nav a{padding:8px 4px !important;font-size:12px !important;letter-spacing:0.03em !important}.mm-lang a{padding:0 5px;font-size:12px}.mm-cta{padding:9px 12px !important;font-size:12px !important}}
 @media (max-width:768px){.mm-lang{order:2;margin-left:auto;margin-right:8px}.mm-burger{order:3}}
 @media (max-width:768px){
   .mm-burger{display:inline-flex !important}
@@ -75,10 +78,10 @@ a:focus-visible,button:focus-visible{outline:2px solid #60A5FA;outline-offset:3p
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg>
         </label>
         <a href="./" style="display:inline-flex;align-items:center;min-height:44px;padding:8px clamp(8px,0.9vw,14px);font-family:'Oswald',sans-serif;font-size:clamp(13px,1vw,17px);font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#E2E8F0;border-bottom:2px solid transparent" style-hover="color:#93C5FD">Почетна</a>
+        <a href="./#pat" style="display:inline-flex;align-items:center;min-height:44px;padding:8px clamp(8px,0.9vw,14px);font-family:'Oswald',sans-serif;font-size:clamp(13px,1vw,17px);font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#E2E8F0;border-bottom:2px solid transparent" style-hover="color:#93C5FD">Нашиот пристап</a>
         <a href="tretmani.html" style="display:inline-flex;align-items:center;min-height:44px;padding:8px clamp(8px,0.9vw,14px);font-family:'Oswald',sans-serif;font-size:clamp(13px,1vw,17px);font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#E2E8F0;border-bottom:2px solid transparent" style-hover="color:#93C5FD">Третмани</a>
         <a href="./#faq" style="display:inline-flex;align-items:center;min-height:44px;padding:8px clamp(8px,0.9vw,14px);font-family:'Oswald',sans-serif;font-size:clamp(13px,1vw,17px);font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#E2E8F0;border-bottom:2px solid transparent" style-hover="color:#93C5FD">Прашања</a>
         <a href="dijagnozi.html" style="display:inline-flex;align-items:center;min-height:44px;padding:8px clamp(8px,0.9vw,14px);font-family:'Oswald',sans-serif;font-size:clamp(13px,1vw,17px);font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#E2E8F0;border-bottom:2px solid transparent" style-hover="color:#93C5FD">Дијагнози</a>
-        <a href="#" aria-current="page" style="display:inline-flex;align-items:center;min-height:44px;padding:8px clamp(8px,0.9vw,14px);font-family:'Oswald',sans-serif;font-size:clamp(13px,1vw,17px);font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#93C5FD;border-bottom:2px solid #60A5FA">ФЗО</a>
         <a href="za-nas.html" style="display:inline-flex;align-items:center;min-height:44px;padding:8px clamp(8px,0.9vw,14px);font-family:'Oswald',sans-serif;font-size:clamp(13px,1vw,17px);font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:#E2E8F0;border-bottom:2px solid transparent" style-hover="color:#93C5FD">За нас</a>
       <a href="./#kontakt" class="mm-cta-mobile" style="display:none;align-items:center;justify-content:center;min-height:52px;padding:0 24px;background:#FFFFFF;border:1px solid #334155;border-radius:4px;color:#0F172A;font-family:'Oswald',sans-serif;font-size:16px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase">Закажете преглед</a>
       </nav>
@@ -156,10 +159,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #60A5FA;outline-offset:3p
         <div style="flex:1.4 1 260px;min-width:240px;display:flex;flex-direction:column;gap:14px">
           <div style="width:min(210px,100%)"><img src="assets/logo-mk-w.png" alt="ПЗУ Меридијан Медикал" loading="lazy" style="display:block;width:100%;height:auto"></div>
           <p style="margin:0;max-width:320px;font-size:15px;line-height:1.65;color:#94A3B8;text-wrap:pretty">Специјалистичка ординација за физикална терапија и рехабилитација</p>
-          <div style="display:flex;align-items:center;gap:12px;margin-top:6px">
-            <span style="font-family:'Oswald',sans-serif;font-size:38px;line-height:1;font-weight:700;color:#FFFFFF">20+</span>
-            <span style="font-family:'Oswald',sans-serif;font-size:13px;line-height:1.25;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#FFFFFF">години традиција <br>и доверба</span>
-          </div>
+          <a href="https://www.facebook.com/pzumeridianmedical/" target="_blank" rel="noopener" aria-label="Facebook" style="display:inline-flex;align-items:center;gap:10px;margin-top:6px;font-size:15px;color:#CBD5E1;transition:color 0.25s ease" style-hover="color:#60A5FA"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg>Facebook</a>
         </div>
         <div style="flex:1 1 160px;min-width:160px;display:flex;flex-direction:column;gap:16px">
           <span style="font-size:13px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#60A5FA">Страници</span>
