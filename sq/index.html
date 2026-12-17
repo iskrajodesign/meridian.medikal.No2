@@ -145,6 +145,12 @@ html:not(.mm-scrolled) .mm-burger svg{stroke:#0F172A !important}
 .hr-c{aspect-ratio:2.3/1;object-position:30% 30%;flex:none}
 .hr-d{flex:1 1 0;min-height:0;height:0;object-position:50% 30%}
 @media (max-width:900px){.hr-wrap{grid-template-columns:1fr;padding:112px 5% calc(8vw + 24px);gap:28px}.hr-ph{max-width:560px}.hr-d{min-height:150px}}
+.us-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(24px,4vw,64px);max-width:1100px;margin:0 auto;border-top:1px solid rgba(148,163,184,0.25)}
+.us-item{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:24px 4px;border-bottom:1px solid rgba(148,163,184,0.25);text-decoration:none;font-family:'Oswald',sans-serif;font-weight:600;font-size:clamp(18px,1.7vw,24px);letter-spacing:0.04em;text-transform:uppercase;color:#FFFFFF}
+.us-item span:last-child{color:#60A5FA;font-size:24px;line-height:1}
+.us-item:hover{color:#60A5FA}
+@media (max-width:900px){.us-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.us-list{grid-template-columns:1fr}}
 .mm-cta-mobile{display:none}
 .mm-lang{flex:none;display:flex;align-items:center;margin-left:clamp(8px,1vw,16px)}
 .mm-lang a{display:inline-flex;align-items:center;min-height:44px;padding:0 clamp(6px,0.6vw,10px);font-family:'Oswald',sans-serif;font-size:clamp(13px,1vw,15px);font-weight:500;letter-spacing:0.08em;color:#E2E8F0;border-bottom:2px solid transparent}
@@ -357,38 +363,14 @@ html:not(.mm-scrolled) .mm-burger svg{stroke:#0F172A !important}
         <p style="margin:0;max-width:640px;font-size:18px;line-height:1.5;font-weight:600;color:#FFFFFF;text-wrap:balance">Terapi fizike moderne për shërim të shpejtë</p>
       </div>
 
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px">
-        <article style="display:flex;flex-direction:column;gap:14px;padding:32px 28px;background:#1A2332;border:1px solid #1E40AF;border-top:3px solid #3B82F6;border-radius:8px;box-shadow:0 0 18px rgba(59,130,246,0.25);transition:all 0.3s ease" style-hover="background:#1C2840;border-color:#38BDF8;transform:translateY(-6px);box-shadow:0 0 0 1px rgba(56,189,248,0.6),0 0 36px rgba(56,189,248,0.32),0 24px 48px rgba(2,6,23,0.55)">
-          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px">
-            <span style="font-family:'Oswald',sans-serif;font-size:40px;line-height:1;font-weight:700;color:#60A5FA">1</span>
-          </div>
-          <h3 style="margin:8px 0 0;font-family:'Oswald',sans-serif;font-size:24px;line-height:1.2;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#FFFFFF">Elektroterapia</h3>
-          <p style="margin:0;font-size:15px;line-height:1.6;color:#AEBACB;text-wrap:pretty">Lehtësim i dhimbjes, stimulim i qarkullimit dhe relaksim i muskujve.</p>
-        </article>
-        <article style="display:flex;flex-direction:column;gap:14px;padding:32px 28px;background:#1A2332;border:1px solid #1E40AF;border-top:3px solid #3B82F6;border-radius:8px;box-shadow:0 0 18px rgba(59,130,246,0.25);transition:all 0.3s ease" style-hover="background:#1C2840;border-color:#38BDF8;transform:translateY(-6px);box-shadow:0 0 0 1px rgba(56,189,248,0.6),0 0 36px rgba(56,189,248,0.32),0 24px 48px rgba(2,6,23,0.55)">
-          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px">
-            <span style="font-family:'Oswald',sans-serif;font-size:40px;line-height:1;font-weight:700;color:#60A5FA">2</span>
-          </div>
-          <h3 style="margin:8px 0 0;font-family:'Oswald',sans-serif;font-size:24px;line-height:1.2;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#FFFFFF">Sonoterapia</h3>
-          <p style="margin:0;font-size:15px;line-height:1.6;color:#AEBACB;text-wrap:pretty">Terapi me ultratinguj për trajtim të thellë të indeve dhe të inflamacioneve.</p>
-        </article>
-        <article style="display:flex;flex-direction:column;gap:14px;padding:32px 28px;background:#1A2332;border:1px solid #1E40AF;border-top:3px solid #3B82F6;border-radius:8px;box-shadow:0 0 18px rgba(59,130,246,0.25);transition:all 0.3s ease" style-hover="background:#1C2840;border-color:#38BDF8;transform:translateY(-6px);box-shadow:0 0 0 1px rgba(56,189,248,0.6),0 0 36px rgba(56,189,248,0.32),0 24px 48px rgba(2,6,23,0.55)">
-          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px">
-            <span style="font-family:'Oswald',sans-serif;font-size:40px;line-height:1;font-weight:700;color:#60A5FA">3</span>
-          </div>
-          <h3 style="margin:8px 0 0;font-family:'Oswald',sans-serif;font-size:24px;line-height:1.2;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#FFFFFF">Lazeroterapia</h3>
-          <p style="margin:0;font-size:15px;line-height:1.6;color:#AEBACB;text-wrap:pretty">Rigjenerim i shpejtë i qelizave dhe zvogëlim i ënjtjeve dhe i dhimbjes akute.</p>
-        </article>
-        <article style="display:flex;flex-direction:column;gap:14px;padding:32px 28px;background:#1A2332;border:1px solid #1E40AF;border-top:3px solid #3B82F6;border-radius:8px;box-shadow:0 0 18px rgba(59,130,246,0.25);transition:all 0.3s ease" style-hover="background:#1C2840;border-color:#38BDF8;transform:translateY(-6px);box-shadow:0 0 0 1px rgba(56,189,248,0.6),0 0 36px rgba(56,189,248,0.32),0 24px 48px rgba(2,6,23,0.55)">
-          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px">
-            <span style="font-family:'Oswald',sans-serif;font-size:40px;line-height:1;font-weight:700;color:#60A5FA">4</span>
-          </div>
-          <h3 style="margin:8px 0 0;font-family:'Oswald',sans-serif;font-size:24px;line-height:1.2;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#FFFFFF">Magnetoterapia</h3>
-          <p style="margin:0;font-size:15px;line-height:1.6;color:#AEBACB;text-wrap:pretty">Shërim më i shpejtë i kockave dhe nyjeve me ndihmën e fushës magnetike.</p>
-        </article>
+      <div class="us-list">
+        <a class="us-item" href="tretmani.html"><span>Elektroterapia</span><span aria-hidden="true">→</span></a>
+        <a class="us-item" href="tretmani.html"><span>Sonoterapia</span><span aria-hidden="true">→</span></a>
+        <a class="us-item" href="tretmani.html"><span>Lazeroterapia</span><span aria-hidden="true">→</span></a>
+        <a class="us-item" href="tretmani.html"><span>Magnetoterapia</span><span aria-hidden="true">→</span></a>
+        <a class="us-item" href="tretmani.html"><span>Kinezioterapia</span><span aria-hidden="true">→</span></a>
+        <a class="us-item" href="tretmani.html"><span>Masazhi mjekësor</span><span aria-hidden="true">→</span></a>
       </div>
-
-      <div class="dg-all"><a href="dijagnozi.html"><span>Të gjitha diagnozat</span><span>→</span></a><p>Një faqe e veçantë me emra mjekësorë dhe kategori diagnozash.</p></div>
 
       <sc-if value="{{ showSpecialized }}" hint-placeholder-val="{{ true }}">
         <div style="margin-top:88px;scroll-margin-top:96px" id="napredni-tretmani">

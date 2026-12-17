@@ -40,6 +40,11 @@ a:focus-visible,button:focus-visible{outline:2px solid #60A5FA;outline-offset:3p
 .mm-burger{display:none}
 .mm-nav-close{display:none}
 .mm-scrolled header>div[aria-hidden="true"]{background:rgba(15,23,42,0.95) !important}header>div[aria-hidden="true"]{transition:background 0.25s ease}
+.dg-all{display:flex;flex-direction:column;gap:8px;max-width:1240px;margin:0 auto}
+.dg-all a{display:flex;justify-content:flex-start;align-items:center;gap:14px;text-decoration:none;font-family:'Oswald',sans-serif;font-weight:600;font-size:clamp(18px,1.6vw,22px);letter-spacing:0.04em;text-transform:uppercase;color:#FFFFFF}
+.dg-all a span:last-child{color:#60A5FA;font-size:24px;line-height:1}
+.dg-all a:hover{color:#60A5FA}
+.dg-all p{margin:0;font-size:15px;line-height:1.5;color:#AEBACB}
 .mm-cta-mobile{display:none}
 .mm-lang{flex:none;display:flex;align-items:center;margin-left:clamp(8px,1vw,16px)}
 .mm-lang a{display:inline-flex;align-items:center;min-height:44px;padding:0 clamp(6px,0.6vw,10px);font-family:'Oswald',sans-serif;font-size:clamp(13px,1vw,15px);font-weight:500;letter-spacing:0.08em;color:#E2E8F0;border-bottom:2px solid transparent}
@@ -180,6 +185,10 @@ a:focus-visible,button:focus-visible{outline:2px solid #60A5FA;outline-offset:3p
       <p style="margin:0;font-size:16px;line-height:1.7;color:#94A3B8;text-wrap:pretty">Terapia Shockwave, PRP dhe blloqe intervenuese nën udhëheqje me ultratinguj — për gjendje që kërkojnë qasje të specializuar.</p>
       <a href="specijalizirani-tretmani.html" style="margin-top:8px;display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:0 clamp(24px,2vw,36px);background:#2563EB;border:1px solid #2563EB;border-radius:4px;color:#FFFFFF;font-family:'Oswald',sans-serif;font-size:16px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;transition:all 0.2s ease" style-hover="background:#FFFFFF;border-color:#2563EB;color:#2563EB;transform:translateY(-2px);box-shadow:0 12px 30px rgba(37,99,235,0.35)">Mësoni më shumë <span aria-hidden="true">→</span></a>
     </div>
+  </section>
+
+  <section data-screen-label="All diagnoses" style="position:relative;background:#111827;padding:0 8% clamp(88px,10vw,140px)">
+    <div class="dg-all" style="padding-top:clamp(32px,4vw,48px);border-top:1px solid rgba(148,163,184,0.25)"><a href="dijagnozi.html"><span>Të gjitha diagnozat</span><span>→</span></a><p>Një faqe e veçantë me emra mjekësorë dhe kategori diagnozash.</p></div>
   </section>
 
   <footer data-screen-label="Footer" style="position:relative;z-index:3;margin-top:clamp(-64px,-5vw,-32px);background:#1E4E8C;clip-path:polygon(0 clamp(32px,5vw,64px),100% 0,100% 100%,0 100%);padding-top:clamp(40px,6vw,76px)">
