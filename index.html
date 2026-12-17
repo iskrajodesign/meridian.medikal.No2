@@ -103,6 +103,7 @@
 }
 </script>
 <link rel="preload" as="image" href="assets/hero-room.jpg" fetchpriority="high">
+<script>(function(){var d=document.documentElement,f=function(){d.classList.toggle("mm-scrolled",(window.pageYOffset||d.scrollTop)>24)};window.addEventListener("scroll",f,{passive:true});f()})();</script>
 <script src="./support.js"></script>
 </head>
 <body>
@@ -119,6 +120,7 @@ a:hover{color:#FFFFFF}
 a:focus-visible,button:focus-visible{outline:2px solid #60A5FA;outline-offset:3px;border-radius:3px}
 .mm-burger{display:none}
 .mm-nav-close{display:none}
+.mm-scrolled header>div[aria-hidden="true"]{background:rgba(15,23,42,0.86) !important}header>div[aria-hidden="true"]{transition:background 0.25s ease}
 .mm-cta-mobile{display:none}
 .mm-lang{flex:none;display:flex;align-items:center;margin-left:clamp(8px,1vw,16px)}
 .mm-lang a{display:inline-flex;align-items:center;min-height:44px;padding:0 clamp(6px,0.6vw,10px);font-family:'Oswald',sans-serif;font-size:clamp(13px,1vw,15px);font-weight:500;letter-spacing:0.08em;color:#E2E8F0;border-bottom:2px solid transparent}
@@ -239,7 +241,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #60A5FA;outline-offset:3p
 
 
 
-  <header data-screen-label="Header" style="position:absolute;top:0;left:0;right:0;z-index:60">
+  <header data-screen-label="Header" style="position:fixed;top:0;left:0;right:0;z-index:60">
     <div aria-hidden="true" style="position:absolute;inset:0;z-index:-1;background:transparent"></div>
     <div style="padding:clamp(8px,0.8vw,14px) max(5%,min(8%,calc((100vw - 1000px) * 999)));display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 20px">
       <a href="#hero" aria-label="ПЗУ Меридијан Медикал – почетна" style="flex:none;display:block;color:#FFFFFF">
@@ -277,7 +279,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #60A5FA;outline-offset:3p
         <h1 style="margin:0 0 clamp(10px,0.9vw,18px);font-family:'Oswald',sans-serif;font-size:clamp(30px,3.1vw,62px);line-height:1.05;font-weight:700;letter-spacing:0.01em;text-transform:uppercase;color:#FFFFFF;text-wrap:balance">Врвна физикална терапија за живот без болка</h1>
         <p style="margin:0 0 clamp(18px,1.7vw,32px);font-size:clamp(13px,0.95vw,18px);line-height:1.5;color:#D8DEE8;text-wrap:pretty">Повеќе од 20 години искуство во рехабилитација, третман на болка и оспособување. Посветена грижа за вашето здравје со најсовремени методи.</p>
         <div style="display:flex;flex-wrap:wrap;gap:clamp(8px,0.6vw,12px)">
-          <a href="#kontakt" style="display:inline-flex;align-items:center;min-height:clamp(40px,2.6vw,52px);padding:0 clamp(16px,1.3vw,28px);background:#FFFFFF;border:1px solid rgba(148,163,184,0.35);border-radius:4px;color:#0F172A;font-family:'Oswald',sans-serif;font-size:clamp(13px,0.95vw,17px);font-weight:700;letter-spacing:0.06em;text-transform:uppercase;transition:all 0.25s ease" style-hover="background:#1E293B;border-color:rgba(148,163,184,0.6);color:#FFFFFF;transform:translateY(-2px);box-shadow:0 12px 28px rgba(2,6,23,0.45)">Побарајте консултација</a>
+          <a href="#kontakt" style="display:inline-flex;align-items:center;min-height:clamp(40px,2.6vw,52px);padding:0 clamp(16px,1.3vw,28px);background:#FFFFFF;border:1px solid rgba(148,163,184,0.35);border-radius:4px;color:#0F172A;font-family:'Oswald',sans-serif;font-size:clamp(13px,0.95vw,17px);font-weight:700;letter-spacing:0.06em;text-transform:uppercase;transition:all 0.25s ease" style-hover="background:#1E293B;border-color:rgba(148,163,184,0.6);color:#FFFFFF;transform:translateY(-2px);box-shadow:0 12px 28px rgba(2,6,23,0.45)">Закажете преглед</a>
           <a href="specijalizirani-tretmani.html" style="display:inline-flex;align-items:center;gap:8px;min-height:clamp(40px,2.6vw,52px);padding:0 clamp(16px,1.3vw,28px);border:1px solid #2563EB;border-radius:4px;background:#2563EB;color:#FFFFFF;font-family:'Oswald',sans-serif;font-size:clamp(13px,0.95vw,17px);font-weight:700;letter-spacing:0.06em;text-transform:uppercase;transition:all 0.2s ease" style-hover="background:#FFFFFF;border-color:#2563EB;color:#2563EB;transform:translateY(-2px);box-shadow:0 12px 30px rgba(37,99,235,0.35)">специјализирани третмани</a>
         </div>
         <div style="display:flex;align-items:center;gap:clamp(8px,0.7vw,14px);margin-top:clamp(18px,1.8vw,34px)">

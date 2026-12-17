@@ -22,6 +22,7 @@
 <meta name="twitter:title" content="About us – PZU Meridian Medical | 20 years of physical therapy in Skopje">
 <meta name="twitter:description" content="PZU “Meridian Medical” has been offering physical medicine and rehabilitation in Skopje for 20 years, with a team dedicated to an individual approach for every patient.">
 <meta name="twitter:image" content="https://meridianmedikal.mk/assets/og-en.png">
+<script>(function(){var d=document.documentElement,f=function(){d.classList.toggle("mm-scrolled",(window.pageYOffset||d.scrollTop)>24)};window.addEventListener("scroll",f,{passive:true});f()})();</script>
 <script src="../support.js"></script>
 </head>
 <body>
@@ -38,6 +39,7 @@ a:hover{color:#FFFFFF}
 a:focus-visible,button:focus-visible{outline:2px solid #60A5FA;outline-offset:3px;border-radius:3px}
 .mm-burger{display:none}
 .mm-nav-close{display:none}
+.mm-scrolled header>div[aria-hidden="true"]{background:rgba(15,23,42,0.86) !important}header>div[aria-hidden="true"]{transition:background 0.25s ease}
 .mm-cta-mobile{display:none}
 .mm-lang{flex:none;display:flex;align-items:center;margin-left:clamp(8px,1vw,16px)}
 .mm-lang a{display:inline-flex;align-items:center;min-height:44px;padding:0 clamp(6px,0.6vw,10px);font-family:'Oswald',sans-serif;font-size:clamp(13px,1vw,15px);font-weight:500;letter-spacing:0.08em;color:#E2E8F0;border-bottom:2px solid transparent}
@@ -59,7 +61,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #60A5FA;outline-offset:3p
 </helmet>
 <div style="background:#0F172A;color:#FFFFFF;font-family:'Onest',system-ui,sans-serif">
 
-  <header data-screen-label="Header" style="position:relative;z-index:60">
+  <header data-screen-label="Header" style="position:sticky;top:0;z-index:60">
     <div aria-hidden="true" style="position:absolute;inset:0;z-index:-1;background:transparent"></div>
     <div style="padding:clamp(8px,0.8vw,14px) max(5%,min(8%,calc((100vw - 1000px) * 999)));display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 20px">
       <a href="./#hero" aria-label="PZU Meridian Medical – home" style="flex:none;display:block;color:#FFFFFF">
