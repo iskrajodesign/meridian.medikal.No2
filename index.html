@@ -61,26 +61,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Дали работите со Фондот за здравствено осигурување (ФЗО)?",
+      "name": "Дали терапиите се болни?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Да. ПЗУ „Меридијан Медикал“ работи со Фондот за здравствено осигурување (ФЗО) за физикална медицина и рехабилитација."
+        "text": "Физикалните и специјализираните третмани се дизајнирани да ја намалат, а не да ја зголемат болката."
       }
     },
     {
       "@type": "Question",
-      "name": "Колку време трае една терапевтска сесија и колку денови најчесто трае целиот циклус?",
+      "name": "Што да понесам на првиот преглед?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Еден комплетен тераписки третман најчесто трае околу 1 час и 15 минути. Целосниот циклус зависи од дијагнозата и состојбата на пациентот, а најчесто опфаќа серија од 10 или повеќе денови за оптимални и трајни резултати."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Дали терапиите се болни и како да се подготвам за првиот третман?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Физикалните и специјализираните третмани се дизајнирани да ја намалат, а не да ја зголемат болката. Пред првиот третман не е потребна посебна подготовка, освен да понесете претходна медицинска документација доколку ја имате."
+        "text": "Пред првиот третман не е потребна посебна подготовка, освен да понесете претходна медицинска документација доколку ја имате."
       }
     },
     {
@@ -485,51 +477,115 @@ html:not(.mm-scrolled) .mm-burger svg{stroke:#0F172A !important}
 
         <div style="background:#1A2332;border:1px solid #1E3A5F;border-radius:8px;overflow:hidden">
           <button data-index="0" onClick="{{ toggleFaq }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;background:transparent;border:none;cursor:pointer;text-align:left;color:#FFFFFF;font-family:'Oswald',sans-serif;font-size:clamp(15px,1.1vw,18px);font-weight:600;letter-spacing:0.01em">
-            <span>Дали работите со Фондот за здравствено осигурување (ФЗО)?</span>
+            <span>Колку трае првиот преглед?</span>
             <sc-if value="{{ faqOpen0 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M5 12h14"></path></svg></sc-if>
             <sc-if value="{{ faqClosed0 }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M12 5v14M5 12h14"></path></svg></sc-if>
           </button>
           <sc-if value="{{ faqOpen0 }}" hint-placeholder-val="{{ false }}">
             <div style="padding:0 24px 22px;font-size:15px;line-height:1.65;color:#94A3B8">
-              <p style="margin:0 0 10px">Да. ПЗУ „Меридијан Медикал“ работи со Фондот за здравствено осигурување (ФЗО) за физикална медицина и рехабилитација. За постапката и потребните чекори, погледнете ја страницата „ФЗО“.</p>
-              <a href="fzo.html" style="display:inline-flex;align-items:center;gap:6px;font-weight:600;color:#60A5FA" style-hover="color:#93C5FD">Погледнете ја постапката за ФЗО <span aria-hidden="true">→</span></a>
+              <p style="margin:0">Одговорот наскоро ќе биде додаден.</p>
             </div>
           </sc-if>
         </div>
 
         <div style="background:#1A2332;border:1px solid #1E3A5F;border-radius:8px;overflow:hidden">
           <button data-index="1" onClick="{{ toggleFaq }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;background:transparent;border:none;cursor:pointer;text-align:left;color:#FFFFFF;font-family:'Oswald',sans-serif;font-size:clamp(15px,1.1vw,18px);font-weight:600;letter-spacing:0.01em">
-            <span>Колку време трае една терапевтска сесија и колку денови најчесто трае целиот циклус?</span>
+            <span>Дали ми треба упат од лекар?</span>
             <sc-if value="{{ faqOpen1 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M5 12h14"></path></svg></sc-if>
             <sc-if value="{{ faqClosed1 }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M12 5v14M5 12h14"></path></svg></sc-if>
           </button>
           <sc-if value="{{ faqOpen1 }}" hint-placeholder-val="{{ false }}">
             <div style="padding:0 24px 22px;font-size:15px;line-height:1.65;color:#94A3B8">
-              <p style="margin:0">Еден комплетен тераписки третман најчесто трае околу 1 час и 15 минути. Целосниот циклус зависи од дијагнозата и состојбата на пациентот, а најчесто опфаќа серија од 10 или повеќе денови за оптимални и трајни резултати.</p>
+              <p style="margin:0">Одговорот наскоро ќе биде додаден.</p>
             </div>
           </sc-if>
         </div>
 
         <div style="background:#1A2332;border:1px solid #1E3A5F;border-radius:8px;overflow:hidden">
           <button data-index="2" onClick="{{ toggleFaq }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;background:transparent;border:none;cursor:pointer;text-align:left;color:#FFFFFF;font-family:'Oswald',sans-serif;font-size:clamp(15px,1.1vw,18px);font-weight:600;letter-spacing:0.01em">
-            <span>Дали терапиите се болни и како да се подготвам за првиот третман?</span>
+            <span>Што да понесам на првиот преглед?</span>
             <sc-if value="{{ faqOpen2 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M5 12h14"></path></svg></sc-if>
             <sc-if value="{{ faqClosed2 }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M12 5v14M5 12h14"></path></svg></sc-if>
           </button>
           <sc-if value="{{ faqOpen2 }}" hint-placeholder-val="{{ false }}">
             <div style="padding:0 24px 22px;font-size:15px;line-height:1.65;color:#94A3B8">
-              <p style="margin:0">Физикалните и специјализираните третмани се дизајнирани да ја намалат, а не да ја зголемат болката. Пред првиот третман не е потребна посебна подготовка, освен да понесете претходна медицинска документација доколку ја имате.</p>
+              <p style="margin:0">Пред првиот третман не е потребна посебна подготовка, освен да понесете претходна медицинска документација доколку ја имате.</p>
             </div>
           </sc-if>
         </div>
 
         <div style="background:#1A2332;border:1px solid #1E3A5F;border-radius:8px;overflow:hidden">
           <button data-index="3" onClick="{{ toggleFaq }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;background:transparent;border:none;cursor:pointer;text-align:left;color:#FFFFFF;font-family:'Oswald',sans-serif;font-size:clamp(15px,1.1vw,18px);font-weight:600;letter-spacing:0.01em">
-            <span>Дали третманите се прилагодени за постари лица или лица со хронични заболувања?</span>
+            <span>Колку чини?</span>
             <sc-if value="{{ faqOpen3 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M5 12h14"></path></svg></sc-if>
             <sc-if value="{{ faqClosed3 }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M12 5v14M5 12h14"></path></svg></sc-if>
           </button>
           <sc-if value="{{ faqOpen3 }}" hint-placeholder-val="{{ false }}">
+            <div style="padding:0 24px 22px;font-size:15px;line-height:1.65;color:#94A3B8">
+              <p style="margin:0">Одговорот наскоро ќе биде додаден.</p>
+            </div>
+          </sc-if>
+        </div>
+
+        <div style="background:#1A2332;border:1px solid #1E3A5F;border-radius:8px;overflow:hidden">
+          <button data-index="4" onClick="{{ toggleFaq }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;background:transparent;border:none;cursor:pointer;text-align:left;color:#FFFFFF;font-family:'Oswald',sans-serif;font-size:clamp(15px,1.1vw,18px);font-weight:600;letter-spacing:0.01em">
+            <span>Дали можам да дојдам без закажување?</span>
+            <sc-if value="{{ faqOpen4 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M5 12h14"></path></svg></sc-if>
+            <sc-if value="{{ faqClosed4 }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M12 5v14M5 12h14"></path></svg></sc-if>
+          </button>
+          <sc-if value="{{ faqOpen4 }}" hint-placeholder-val="{{ false }}">
+            <div style="padding:0 24px 22px;font-size:15px;line-height:1.65;color:#94A3B8">
+              <p style="margin:0">Одговорот наскоро ќе биде додаден.</p>
+            </div>
+          </sc-if>
+        </div>
+
+        <div style="background:#1A2332;border:1px solid #1E3A5F;border-radius:8px;overflow:hidden">
+          <button data-index="5" onClick="{{ toggleFaq }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;background:transparent;border:none;cursor:pointer;text-align:left;color:#FFFFFF;font-family:'Oswald',sans-serif;font-size:clamp(15px,1.1vw,18px);font-weight:600;letter-spacing:0.01em">
+            <span>Што ако морам да откажам термин?</span>
+            <sc-if value="{{ faqOpen5 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M5 12h14"></path></svg></sc-if>
+            <sc-if value="{{ faqClosed5 }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M12 5v14M5 12h14"></path></svg></sc-if>
+          </button>
+          <sc-if value="{{ faqOpen5 }}" hint-placeholder-val="{{ false }}">
+            <div style="padding:0 24px 22px;font-size:15px;line-height:1.65;color:#94A3B8">
+              <p style="margin:0">Одговорот наскоро ќе биде додаден.</p>
+            </div>
+          </sc-if>
+        </div>
+
+        <div style="background:#1A2332;border:1px solid #1E3A5F;border-radius:8px;overflow:hidden">
+          <button data-index="6" onClick="{{ toggleFaq }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;background:transparent;border:none;cursor:pointer;text-align:left;color:#FFFFFF;font-family:'Oswald',sans-serif;font-size:clamp(15px,1.1vw,18px);font-weight:600;letter-spacing:0.01em">
+            <span>Каде сте и има ли паркинг?</span>
+            <sc-if value="{{ faqOpen6 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M5 12h14"></path></svg></sc-if>
+            <sc-if value="{{ faqClosed6 }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M12 5v14M5 12h14"></path></svg></sc-if>
+          </button>
+          <sc-if value="{{ faqOpen6 }}" hint-placeholder-val="{{ false }}">
+            <div style="padding:0 24px 22px;font-size:15px;line-height:1.65;color:#94A3B8">
+              <p style="margin:0">Одговорот наскоро ќе биде додаден.</p>
+            </div>
+          </sc-if>
+        </div>
+
+        <div style="background:#1A2332;border:1px solid #1E3A5F;border-radius:8px;overflow:hidden">
+          <button data-index="7" onClick="{{ toggleFaq }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;background:transparent;border:none;cursor:pointer;text-align:left;color:#FFFFFF;font-family:'Oswald',sans-serif;font-size:clamp(15px,1.1vw,18px);font-weight:600;letter-spacing:0.01em">
+            <span>Дали терапиите се болни?</span>
+            <sc-if value="{{ faqOpen7 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M5 12h14"></path></svg></sc-if>
+            <sc-if value="{{ faqClosed7 }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M12 5v14M5 12h14"></path></svg></sc-if>
+          </button>
+          <sc-if value="{{ faqOpen7 }}" hint-placeholder-val="{{ false }}">
+            <div style="padding:0 24px 22px;font-size:15px;line-height:1.65;color:#94A3B8">
+              <p style="margin:0">Физикалните и специјализираните третмани се дизајнирани да ја намалат, а не да ја зголемат болката.</p>
+            </div>
+          </sc-if>
+        </div>
+
+        <div style="background:#1A2332;border:1px solid #1E3A5F;border-radius:8px;overflow:hidden">
+          <button data-index="8" onClick="{{ toggleFaq }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;background:transparent;border:none;cursor:pointer;text-align:left;color:#FFFFFF;font-family:'Oswald',sans-serif;font-size:clamp(15px,1.1vw,18px);font-weight:600;letter-spacing:0.01em">
+            <span>Дали третманите се прилагодени за постари лица или лица со хронични заболувања?</span>
+            <sc-if value="{{ faqOpen8 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M5 12h14"></path></svg></sc-if>
+            <sc-if value="{{ faqClosed8 }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M12 5v14M5 12h14"></path></svg></sc-if>
+          </button>
+          <sc-if value="{{ faqOpen8 }}" hint-placeholder-val="{{ false }}">
             <div style="padding:0 24px 22px;font-size:15px;line-height:1.65;color:#94A3B8">
               <p style="margin:0">Да, секој план на терапија се изработува индивидуално по преглед со специјарист, со целосно почитување на возраста, општата здравствена состојба и специфичните ограничувања на пациентот.</p>
             </div>
@@ -537,12 +593,12 @@ html:not(.mm-scrolled) .mm-burger svg{stroke:#0F172A !important}
         </div>
 
         <div style="background:#1A2332;border:1px solid #1E3A5F;border-radius:8px;overflow:hidden">
-          <button data-index="4" onClick="{{ toggleFaq }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;background:transparent;border:none;cursor:pointer;text-align:left;color:#FFFFFF;font-family:'Oswald',sans-serif;font-size:clamp(15px,1.1vw,18px);font-weight:600;letter-spacing:0.01em">
+          <button data-index="9" onClick="{{ toggleFaq }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;background:transparent;border:none;cursor:pointer;text-align:left;color:#FFFFFF;font-family:'Oswald',sans-serif;font-size:clamp(15px,1.1vw,18px);font-weight:600;letter-spacing:0.01em">
             <span>Дали нудите неинвазивни решенија за хронична болка во грбот и 'рбетот?</span>
-            <sc-if value="{{ faqOpen4 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M5 12h14"></path></svg></sc-if>
-            <sc-if value="{{ faqClosed4 }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M12 5v14M5 12h14"></path></svg></sc-if>
+            <sc-if value="{{ faqOpen9 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M5 12h14"></path></svg></sc-if>
+            <sc-if value="{{ faqClosed9 }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M12 5v14M5 12h14"></path></svg></sc-if>
           </button>
-          <sc-if value="{{ faqOpen4 }}" hint-placeholder-val="{{ false }}">
+          <sc-if value="{{ faqOpen9 }}" hint-placeholder-val="{{ false }}">
             <div style="padding:0 24px 22px;font-size:15px;line-height:1.65;color:#94A3B8">
               <p style="margin:0">Да, специјализирани сме за напредни нехируршки методи и третмани кои ефикасно ја третираат коренската и грбната болка без потреба од операција.</p>
             </div>
@@ -698,6 +754,11 @@ class Component extends DCLogic {
       faqOpen2: this.state.openFaq === 2, faqClosed2: this.state.openFaq !== 2,
       faqOpen3: this.state.openFaq === 3, faqClosed3: this.state.openFaq !== 3,
       faqOpen4: this.state.openFaq === 4, faqClosed4: this.state.openFaq !== 4,
+      faqOpen5: this.state.openFaq === 5, faqClosed5: this.state.openFaq !== 5,
+      faqOpen6: this.state.openFaq === 6, faqClosed6: this.state.openFaq !== 6,
+      faqOpen7: this.state.openFaq === 7, faqClosed7: this.state.openFaq !== 7,
+      faqOpen8: this.state.openFaq === 8, faqClosed8: this.state.openFaq !== 8,
+      faqOpen9: this.state.openFaq === 9, faqClosed9: this.state.openFaq !== 9,
     };
   }
 }

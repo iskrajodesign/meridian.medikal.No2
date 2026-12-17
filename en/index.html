@@ -61,26 +61,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Do you work with the Health Insurance Fund (HIF)?",
+      "name": "Are the therapies painful?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. PZU “Meridian Medical” works with the Health Insurance Fund (HIF) for physical medicine and rehabilitation."
+        "text": "Physical and specialized treatments are designed to reduce pain, not increase it."
       }
     },
     {
       "@type": "Question",
-      "name": "How long does a therapy session last and how many days does the whole cycle usually take?",
+      "name": "What should I bring to the first examination?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A complete therapy treatment usually lasts about 1 hour and 15 minutes. The full cycle depends on the diagnosis and the patient’s condition, and usually covers a series of 10 or more days for optimal and lasting results."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are the therapies painful and how should I prepare for the first treatment?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Physical and specialized treatments are designed to reduce pain, not increase it. No special preparation is needed before the first treatment, except bringing previous medical documentation if you have it."
+        "text": "No special preparation is needed before the first treatment, except to bring any previous medical documentation you have."
       }
     },
     {
@@ -485,51 +477,115 @@ html:not(.mm-scrolled) .mm-burger svg{stroke:#0F172A !important}
 
         <div style="background:#1A2332;border:1px solid #1E3A5F;border-radius:8px;overflow:hidden">
           <button data-index="0" onClick="{{ toggleFaq }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;background:transparent;border:none;cursor:pointer;text-align:left;color:#FFFFFF;font-family:'Oswald',sans-serif;font-size:clamp(15px,1.1vw,18px);font-weight:600;letter-spacing:0.01em">
-            <span>Do you work with the Health Insurance Fund (HIF)?</span>
+            <span>How long does the first examination take?</span>
             <sc-if value="{{ faqOpen0 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M5 12h14"></path></svg></sc-if>
             <sc-if value="{{ faqClosed0 }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M12 5v14M5 12h14"></path></svg></sc-if>
           </button>
           <sc-if value="{{ faqOpen0 }}" hint-placeholder-val="{{ false }}">
             <div style="padding:0 24px 22px;font-size:15px;line-height:1.65;color:#94A3B8">
-              <p style="margin:0 0 10px">Yes. PZU “Meridian Medical” works with the Health Insurance Fund (HIF) for physical medicine and rehabilitation. For the procedure and the necessary steps, see the “HIF” page.</p>
-              <a href="fzo.html" style="display:inline-flex;align-items:center;gap:6px;font-weight:600;color:#60A5FA" style-hover="color:#93C5FD">See the HIF procedure <span aria-hidden="true">→</span></a>
+              <p style="margin:0">The answer will be added soon.</p>
             </div>
           </sc-if>
         </div>
 
         <div style="background:#1A2332;border:1px solid #1E3A5F;border-radius:8px;overflow:hidden">
           <button data-index="1" onClick="{{ toggleFaq }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;background:transparent;border:none;cursor:pointer;text-align:left;color:#FFFFFF;font-family:'Oswald',sans-serif;font-size:clamp(15px,1.1vw,18px);font-weight:600;letter-spacing:0.01em">
-            <span>How long does a therapy session last and how many days does the whole cycle usually take?</span>
+            <span>Do I need a referral from a doctor?</span>
             <sc-if value="{{ faqOpen1 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M5 12h14"></path></svg></sc-if>
             <sc-if value="{{ faqClosed1 }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M12 5v14M5 12h14"></path></svg></sc-if>
           </button>
           <sc-if value="{{ faqOpen1 }}" hint-placeholder-val="{{ false }}">
             <div style="padding:0 24px 22px;font-size:15px;line-height:1.65;color:#94A3B8">
-              <p style="margin:0">A complete therapy treatment usually lasts about 1 hour and 15 minutes. The full cycle depends on the diagnosis and the patient’s condition, and usually covers a series of 10 or more days for optimal and lasting results.</p>
+              <p style="margin:0">The answer will be added soon.</p>
             </div>
           </sc-if>
         </div>
 
         <div style="background:#1A2332;border:1px solid #1E3A5F;border-radius:8px;overflow:hidden">
           <button data-index="2" onClick="{{ toggleFaq }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;background:transparent;border:none;cursor:pointer;text-align:left;color:#FFFFFF;font-family:'Oswald',sans-serif;font-size:clamp(15px,1.1vw,18px);font-weight:600;letter-spacing:0.01em">
-            <span>Are the therapies painful and how should I prepare for the first treatment?</span>
+            <span>What should I bring to the first examination?</span>
             <sc-if value="{{ faqOpen2 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M5 12h14"></path></svg></sc-if>
             <sc-if value="{{ faqClosed2 }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M12 5v14M5 12h14"></path></svg></sc-if>
           </button>
           <sc-if value="{{ faqOpen2 }}" hint-placeholder-val="{{ false }}">
             <div style="padding:0 24px 22px;font-size:15px;line-height:1.65;color:#94A3B8">
-              <p style="margin:0">Physical and specialized treatments are designed to reduce pain, not increase it. No special preparation is needed before the first treatment, except bringing previous medical documentation if you have it.</p>
+              <p style="margin:0">No special preparation is needed before the first treatment, except to bring any previous medical documentation you have.</p>
             </div>
           </sc-if>
         </div>
 
         <div style="background:#1A2332;border:1px solid #1E3A5F;border-radius:8px;overflow:hidden">
           <button data-index="3" onClick="{{ toggleFaq }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;background:transparent;border:none;cursor:pointer;text-align:left;color:#FFFFFF;font-family:'Oswald',sans-serif;font-size:clamp(15px,1.1vw,18px);font-weight:600;letter-spacing:0.01em">
-            <span>Are the treatments suitable for older people or people with chronic conditions?</span>
+            <span>How much does it cost?</span>
             <sc-if value="{{ faqOpen3 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M5 12h14"></path></svg></sc-if>
             <sc-if value="{{ faqClosed3 }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M12 5v14M5 12h14"></path></svg></sc-if>
           </button>
           <sc-if value="{{ faqOpen3 }}" hint-placeholder-val="{{ false }}">
+            <div style="padding:0 24px 22px;font-size:15px;line-height:1.65;color:#94A3B8">
+              <p style="margin:0">The answer will be added soon.</p>
+            </div>
+          </sc-if>
+        </div>
+
+        <div style="background:#1A2332;border:1px solid #1E3A5F;border-radius:8px;overflow:hidden">
+          <button data-index="4" onClick="{{ toggleFaq }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;background:transparent;border:none;cursor:pointer;text-align:left;color:#FFFFFF;font-family:'Oswald',sans-serif;font-size:clamp(15px,1.1vw,18px);font-weight:600;letter-spacing:0.01em">
+            <span>Can I come without an appointment?</span>
+            <sc-if value="{{ faqOpen4 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M5 12h14"></path></svg></sc-if>
+            <sc-if value="{{ faqClosed4 }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M12 5v14M5 12h14"></path></svg></sc-if>
+          </button>
+          <sc-if value="{{ faqOpen4 }}" hint-placeholder-val="{{ false }}">
+            <div style="padding:0 24px 22px;font-size:15px;line-height:1.65;color:#94A3B8">
+              <p style="margin:0">The answer will be added soon.</p>
+            </div>
+          </sc-if>
+        </div>
+
+        <div style="background:#1A2332;border:1px solid #1E3A5F;border-radius:8px;overflow:hidden">
+          <button data-index="5" onClick="{{ toggleFaq }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;background:transparent;border:none;cursor:pointer;text-align:left;color:#FFFFFF;font-family:'Oswald',sans-serif;font-size:clamp(15px,1.1vw,18px);font-weight:600;letter-spacing:0.01em">
+            <span>What if I need to cancel my appointment?</span>
+            <sc-if value="{{ faqOpen5 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M5 12h14"></path></svg></sc-if>
+            <sc-if value="{{ faqClosed5 }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M12 5v14M5 12h14"></path></svg></sc-if>
+          </button>
+          <sc-if value="{{ faqOpen5 }}" hint-placeholder-val="{{ false }}">
+            <div style="padding:0 24px 22px;font-size:15px;line-height:1.65;color:#94A3B8">
+              <p style="margin:0">The answer will be added soon.</p>
+            </div>
+          </sc-if>
+        </div>
+
+        <div style="background:#1A2332;border:1px solid #1E3A5F;border-radius:8px;overflow:hidden">
+          <button data-index="6" onClick="{{ toggleFaq }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;background:transparent;border:none;cursor:pointer;text-align:left;color:#FFFFFF;font-family:'Oswald',sans-serif;font-size:clamp(15px,1.1vw,18px);font-weight:600;letter-spacing:0.01em">
+            <span>Where are you located, and is there parking?</span>
+            <sc-if value="{{ faqOpen6 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M5 12h14"></path></svg></sc-if>
+            <sc-if value="{{ faqClosed6 }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M12 5v14M5 12h14"></path></svg></sc-if>
+          </button>
+          <sc-if value="{{ faqOpen6 }}" hint-placeholder-val="{{ false }}">
+            <div style="padding:0 24px 22px;font-size:15px;line-height:1.65;color:#94A3B8">
+              <p style="margin:0">The answer will be added soon.</p>
+            </div>
+          </sc-if>
+        </div>
+
+        <div style="background:#1A2332;border:1px solid #1E3A5F;border-radius:8px;overflow:hidden">
+          <button data-index="7" onClick="{{ toggleFaq }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;background:transparent;border:none;cursor:pointer;text-align:left;color:#FFFFFF;font-family:'Oswald',sans-serif;font-size:clamp(15px,1.1vw,18px);font-weight:600;letter-spacing:0.01em">
+            <span>Are the therapies painful?</span>
+            <sc-if value="{{ faqOpen7 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M5 12h14"></path></svg></sc-if>
+            <sc-if value="{{ faqClosed7 }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M12 5v14M5 12h14"></path></svg></sc-if>
+          </button>
+          <sc-if value="{{ faqOpen7 }}" hint-placeholder-val="{{ false }}">
+            <div style="padding:0 24px 22px;font-size:15px;line-height:1.65;color:#94A3B8">
+              <p style="margin:0">Physical and specialized treatments are designed to reduce pain, not increase it.</p>
+            </div>
+          </sc-if>
+        </div>
+
+        <div style="background:#1A2332;border:1px solid #1E3A5F;border-radius:8px;overflow:hidden">
+          <button data-index="8" onClick="{{ toggleFaq }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;background:transparent;border:none;cursor:pointer;text-align:left;color:#FFFFFF;font-family:'Oswald',sans-serif;font-size:clamp(15px,1.1vw,18px);font-weight:600;letter-spacing:0.01em">
+            <span>Are the treatments suitable for older people or people with chronic conditions?</span>
+            <sc-if value="{{ faqOpen8 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M5 12h14"></path></svg></sc-if>
+            <sc-if value="{{ faqClosed8 }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M12 5v14M5 12h14"></path></svg></sc-if>
+          </button>
+          <sc-if value="{{ faqOpen8 }}" hint-placeholder-val="{{ false }}">
             <div style="padding:0 24px 22px;font-size:15px;line-height:1.65;color:#94A3B8">
               <p style="margin:0">Yes, every therapy plan is made individually after an examination by a specialist, fully respecting the patient’s age, general health condition and specific limitations.</p>
             </div>
@@ -537,12 +593,12 @@ html:not(.mm-scrolled) .mm-burger svg{stroke:#0F172A !important}
         </div>
 
         <div style="background:#1A2332;border:1px solid #1E3A5F;border-radius:8px;overflow:hidden">
-          <button data-index="4" onClick="{{ toggleFaq }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;background:transparent;border:none;cursor:pointer;text-align:left;color:#FFFFFF;font-family:'Oswald',sans-serif;font-size:clamp(15px,1.1vw,18px);font-weight:600;letter-spacing:0.01em">
+          <button data-index="9" onClick="{{ toggleFaq }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;background:transparent;border:none;cursor:pointer;text-align:left;color:#FFFFFF;font-family:'Oswald',sans-serif;font-size:clamp(15px,1.1vw,18px);font-weight:600;letter-spacing:0.01em">
             <span>Do you offer non-invasive solutions for chronic back and spine pain?</span>
-            <sc-if value="{{ faqOpen4 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M5 12h14"></path></svg></sc-if>
-            <sc-if value="{{ faqClosed4 }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M12 5v14M5 12h14"></path></svg></sc-if>
+            <sc-if value="{{ faqOpen9 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M5 12h14"></path></svg></sc-if>
+            <sc-if value="{{ faqClosed9 }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" style="flex:none"><path d="M12 5v14M5 12h14"></path></svg></sc-if>
           </button>
-          <sc-if value="{{ faqOpen4 }}" hint-placeholder-val="{{ false }}">
+          <sc-if value="{{ faqOpen9 }}" hint-placeholder-val="{{ false }}">
             <div style="padding:0 24px 22px;font-size:15px;line-height:1.65;color:#94A3B8">
               <p style="margin:0">Yes, we specialize in advanced non-surgical methods and treatments that effectively address nerve root and back pain without the need for surgery.</p>
             </div>
@@ -698,6 +754,11 @@ class Component extends DCLogic {
       faqOpen2: this.state.openFaq === 2, faqClosed2: this.state.openFaq !== 2,
       faqOpen3: this.state.openFaq === 3, faqClosed3: this.state.openFaq !== 3,
       faqOpen4: this.state.openFaq === 4, faqClosed4: this.state.openFaq !== 4,
+      faqOpen5: this.state.openFaq === 5, faqClosed5: this.state.openFaq !== 5,
+      faqOpen6: this.state.openFaq === 6, faqClosed6: this.state.openFaq !== 6,
+      faqOpen7: this.state.openFaq === 7, faqClosed7: this.state.openFaq !== 7,
+      faqOpen8: this.state.openFaq === 8, faqClosed8: this.state.openFaq !== 8,
+      faqOpen9: this.state.openFaq === 9, faqClosed9: this.state.openFaq !== 9,
     };
   }
 }
