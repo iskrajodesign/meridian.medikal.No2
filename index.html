@@ -138,11 +138,13 @@ html:not(.mm-scrolled) .mm-burger svg{stroke:#0F172A !important}
 .hr-btns a{display:inline-flex;align-items:center;min-height:clamp(40px,2.6vw,52px);padding:0 clamp(16px,1.3vw,28px);border-radius:4px;font-family:'Oswald',sans-serif;font-size:clamp(13px,0.95vw,17px);font-weight:700;letter-spacing:0.06em;text-transform:uppercase;transition:all 0.2s ease}
 .hr-b1{background:#0F2A5C;border:1px solid #0F2A5C;color:#FFFFFF}
 .hr-b2{background:#2563EB;border:1px solid #2563EB;color:#FFFFFF}
-.hr-ph{display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,1.3fr);gap:clamp(12px,1.2vw,20px);align-items:end}
+.hr-ph{display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,1.3fr);gap:clamp(12px,1.2vw,20px);align-items:stretch}
 .hr-ph img{display:block;width:100%;object-fit:cover;border-radius:4px}
 .hr-a{aspect-ratio:250/560;object-position:50% 35%}
-.hr-c{aspect-ratio:316/450;object-position:30% 0%}
-@media (max-width:900px){.hr-wrap{grid-template-columns:1fr;padding:112px 5% calc(8vw + 24px);gap:28px}.hr-ph{max-width:560px}}
+.hr-r{display:flex;flex-direction:column;gap:clamp(12px,1.2vw,20px);align-self:stretch;min-width:0}
+.hr-c{aspect-ratio:2.3/1;object-position:30% 30%;flex:none}
+.hr-d{flex:1 1 0;min-height:0;height:0;object-position:50% 30%}
+@media (max-width:900px){.hr-wrap{grid-template-columns:1fr;padding:112px 5% calc(8vw + 24px);gap:28px}.hr-ph{max-width:560px}.hr-d{min-height:150px}}
 .mm-cta-mobile{display:none}
 .mm-lang{flex:none;display:flex;align-items:center;margin-left:clamp(8px,1vw,16px)}
 .mm-lang a{display:inline-flex;align-items:center;min-height:44px;padding:0 clamp(6px,0.6vw,10px);font-family:'Oswald',sans-serif;font-size:clamp(13px,1vw,15px);font-weight:500;letter-spacing:0.08em;color:#E2E8F0;border-bottom:2px solid transparent}
@@ -303,7 +305,7 @@ html:not(.mm-scrolled) .mm-burger svg{stroke:#0F172A !important}
       </div>
       <div class="hr-ph">
         <img class="hr-a" src="assets/hero-shock.jpg" alt="" aria-hidden="true" fetchpriority="high" decoding="async">
-        <img class="hr-c" src="assets/hero-room.jpg" alt="" aria-hidden="true" decoding="async">
+        <div class="hr-r"><img class="hr-c" src="assets/hero-room.jpg" alt="" aria-hidden="true" decoding="async"><img class="hr-d" src="assets/hero-vezbi.jpg" alt="" aria-hidden="true" decoding="async"></div>
       </div>
     </div>
   </section>
