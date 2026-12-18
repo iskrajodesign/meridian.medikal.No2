@@ -111,7 +111,6 @@
  "Кога болката ви го отежнува секојдневието,": "When pain makes everyday life harder,",
  "важно е да го откриете вистинскиот пристап.": "it is important to find the right approach.",
  "Ве боли вратот?": "Does your neck hurt?",
- "Тешко да вртите главата": "Is it hard to turn your head",
  "или чувствувате затегнатост во рамената?": "or do you feel tension in your shoulders?",
  "Ве боли грбот?": "Does your back hurt?",
  "Ве пресекува во половината": "A sharp pain catches you in the lower back",
@@ -356,5 +355,8 @@
  "Ако мора да го откажете терминот, ве молиме известете нè најмалку 24 часа однапред.": "If you must cancel your appointment, please let us know at least 24 hours in advance.",
  "Не, не ви треба упат. Можете да се јавите и да закажете термин и без упат.": "No, you do not need a referral. You can call and book an appointment without one.",
  "Се наоѓаме на ул. Сливовска 6А, Скопје 1000. Има бесплатен паркинг.": "We are located at 6A Slivovska St., Skopje 1000. Free parking is available.",
- "Прегледот трае околу 30 минути.": "The examination takes about 30 minutes."
+ "Прегледот трае околу 30 минути.": "The examination takes about 30 minutes.",
+ "Тешко да ја вртите главата": "Is it hard to turn your head",
+ "Се наоѓаме на": "We are located at",
+ ". Има бесплатен паркинг.": ". Free parking is available."
 }

@@ -120,6 +120,7 @@
 </script>
 <link rel="preload" as="image" href="../assets/hero-room.jpg" fetchpriority="high">
 <script>(function(){var d=document.documentElement,f=function(){var y=Math.max(window.pageYOffset||0,d.scrollTop||0,document.body?document.body.scrollTop:0);d.classList.toggle("mm-scrolled",y>24)};document.addEventListener("scroll",f,{passive:true,capture:true});window.addEventListener("load",f);f()})();</script>
+<script>(function(){var K="mm-scroll:"+location.pathname;function y(){return Math.max(window.pageYOffset||0,document.documentElement.scrollTop||0,document.body?document.body.scrollTop:0)}function save(){try{sessionStorage.setItem(K,String(y()))}catch(e){}}addEventListener("pagehide",save);document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(a)save();var m=e.target.closest&&e.target.closest(".mm-nav a");if(m){var t=document.querySelector(".mm-nav-toggle");if(t)t.checked=false;if(m.getAttribute("href")==="#"){document.body.scrollTop=0;window.scrollTo(0,0)}}},true);try{history.scrollRestoration="manual"}catch(e){}var n=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0];if(n&&n.type==="back_forward"&&!location.hash){var t=parseInt(sessionStorage.getItem(K)||"0",10);if(t>0){var c=0,iv=setInterval(function(){c++;var h=Math.max(document.documentElement.scrollHeight,document.body?document.body.scrollHeight:0);if(h>t+200||c>40){document.body.scrollTop=t;window.scrollTo(0,t);clearInterval(iv)}},100)}}})();</script>
 <script src="../support.js"></script>
 </head>
 <body>
@@ -167,6 +168,7 @@ html:not(.mm-scrolled) .mm-burger svg{stroke:#0F172A !important}
 .us-item:hover{color:#60A5FA}
 @media (max-width:900px){.us-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.us-list{grid-template-columns:1fr}}
+#kontakt{scroll-margin-top:84px !important}
 .mm-cta-mobile{display:none}
 .mm-lang{flex:none;display:flex;align-items:center;margin-left:clamp(8px,1vw,16px)}
 .mm-lang a{display:inline-flex;align-items:center;min-height:44px;padding:0 clamp(6px,0.6vw,10px);font-family:'Oswald',sans-serif;font-size:clamp(13px,1vw,15px);font-weight:500;letter-spacing:0.08em;color:#E2E8F0;border-bottom:2px solid transparent}
@@ -265,7 +267,7 @@ html:not(.mm-scrolled) .mm-burger svg{stroke:#0F172A !important}
 .pa-c h3{margin:0 0 8px;font-size:18px;line-height:1.25}
 .pa-c p{margin:0;font-size:15px;line-height:1.5;color:#C9D6EE}
 .pa-c:not(:last-child)::after{content:"";position:absolute;right:calc(clamp(30px,3.1vw,44px) / -2 - 12px);top:50%;width:24px;height:24px;transform:translateY(-50%);background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2338BDF8' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M3 12h17M14 6l6 6-6 6'/></svg>") center/contain no-repeat}
-@media (max-width:900px){.pa-grid{display:block}.pa-ph{margin:34px 0 14px}.pa-c{margin-bottom:34px;min-height:0}.pa-c:not(:last-child)::after{right:auto;left:50%;top:auto;bottom:-32px;transform:translateX(-50%) rotate(90deg)}}
+@media (max-width:900px){.pa-c:nth-child(2)::after,.pa-c:nth-child(5)::after{display:none}.pa-grid{display:block}.pa-ph{margin:34px 0 14px}.pa-c{margin-bottom:34px;min-height:0}.pa-c:not(:last-child)::after{right:auto;left:50%;top:auto;bottom:-32px;transform:translateX(-50%) rotate(90deg)}}
 @media (min-width:901px){.pt-list{display:none}}
 @media (max-width:900px){.pt-stage{display:none}}
 @media (max-width:900px){.pt-wrap{grid-template-columns:1fr}.pt-col::after{display:none}}
@@ -357,11 +359,11 @@ html:not(.mm-scrolled) .mm-burger svg{stroke:#0F172A !important}
       </div>
       <div class="pa-grid">
 <div class="pa-ph pa-p1"><em>Phase 1</em><span>Preparation</span><strong>First contact and scheduling</strong></div>
-<div class="pa-ph pa-p2"><em>Phase 2</em><span>Examination</span><strong>Diagnostics and plan</strong></div>
-<div class="pa-ph pa-p3"><em>Phase 3</em><span>Therapy</span><strong>Monitoring and check-up</strong></div>
 <div class="pa-c"><b>1</b><h3>Direct contact and appointment</h3><p>You call us so we can confirm the date and time of the first examination.</p></div>
+<div class="pa-ph pa-p2"><em>Phase 2</em><span>Examination</span><strong>Diagnostics and plan</strong></div>
 <div class="pa-c"><b>2</b><h3>First specialist examination</h3><p>The doctor reviews your overall condition and medical documentation.</p></div>
 <div class="pa-c"><b>3</b><h3>Individual plan</h3><p>If needed, additional tests are done, and then the appropriate therapy is determined.</p></div>
+<div class="pa-ph pa-p3"><em>Phase 3</em><span>Therapy</span><strong>Monitoring and check-up</strong></div>
 <div class="pa-c"><b>4</b><h3>Therapy begins</h3><p>Therapy usually lasts 5–10 days, depending on individual needs.</p></div>
 <div class="pa-c"><b>5</b><h3>Final check-up</h3><p>After the therapy is finished, a follow-up examination is done.</p></div>
 </div>
@@ -585,7 +587,7 @@ html:not(.mm-scrolled) .mm-burger svg{stroke:#0F172A !important}
           </button>
           <sc-if value="{{ faqOpen6 }}" hint-placeholder-val="{{ false }}">
             <div style="padding:0 24px 22px;font-size:15px;line-height:1.65;color:#94A3B8">
-              <p style="margin:0">We are located at 6A Slivovska St., Skopje 1000. Free parking is available.</p>
+              <p style="margin:0">We are located at <a href="https://maps.app.goo.gl/uUX6hR8nkphG4NMH9" target="_blank" rel="noopener" style="color:#60A5FA;text-decoration:underline">6A Slivovska St., Skopje 1000</a>. Free parking is available.</p>
             </div>
           </sc-if>
         </div>

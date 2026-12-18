@@ -111,7 +111,6 @@
  "Кога болката ви го отежнува секојдневието,": "Kur dhimbja ua vështirëson jetën e përditshme,",
  "важно е да го откриете вистинскиот пристап.": "është e rëndësishme të gjeni qasjen e duhur.",
  "Ве боли вратот?": "Ju dhemb qafa?",
- "Тешко да вртите главата": "Keni vështirësi ta ktheni kokën",
  "или чувствувате затегнатост во рамената?": "ose ndiheni të tendosur në shpatulla?",
  "Ве боли грбот?": "Ju dhemb shpina?",
  "Ве пресекува во половината": "Ju ther një dhimbje e mprehtë në mes",
@@ -356,5 +355,8 @@
  "Ако мора да го откажете терминот, ве молиме известете нè најмалку 24 часа однапред.": "Nëse duhet ta anuloni takimin, ju lutemi na njoftoni të paktën 24 orë përpara.",
  "Не, не ви треба упат. Можете да се јавите и да закажете термин и без упат.": "Jo, nuk ju nevojitet fletudhëzim. Mund të na telefononi dhe të caktoni takim edhe pa të.",
  "Се наоѓаме на ул. Сливовска 6А, Скопје 1000. Има бесплатен паркинг.": "Ndodhemi në rr. Slivovska 6A, Shkup 1000. Ka parking falas.",
- "Прегледот трае околу 30 минути.": "Vizita zgjat rreth 30 minuta."
+ "Прегледот трае околу 30 минути.": "Vizita zgjat rreth 30 minuta.",
+ "Тешко да ја вртите главата": "Keni vështirësi ta ktheni kokën",
+ "Се наоѓаме на": "Ndodhemi në",
+ ". Има бесплатен паркинг.": ". Ka parking falas."
 }
